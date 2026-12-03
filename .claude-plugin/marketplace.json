@@ -5,15 +5,15 @@
     "email": "29712567+johnisanerd@users.noreply.github.com"
   },
   "metadata": {
-    "description": "Build your own fare history, with a typical-price baseline in every observation.",
-    "version": "1.0.0"
+    "description": "Build your own fare history for the routes and travel dates you name.",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "apify-google-flights-tracking",
       "source": "./apify-google-flights-tracking",
       "skills": "./",
-      "description": "Google flights tracking. Build your own fare history, with a typical-price baseline in every observation.",
+      "description": "Google flights tracking. Build your own fare history for the routes and travel dates you name.",
       "keywords": [
         "apify",
         "flights",
@@ -22,7 +22,7 @@
         "claude"
       ],
       "category": "data-extraction",
-      "version": "1.0.0"
+      "version": "2.0.0"
     }
   ]
 }
